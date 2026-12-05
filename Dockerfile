@@ -1,6 +1,6 @@
 # Official Hermes Agent image, pinned by release tag and multi-arch index digest.
 # .github/workflows/bump.yml rewrites this line when Nous Research ships a release.
-FROM nousresearch/hermes-agent:v2026.9.24@sha256:fca358f12efd65bfaaca05884166f15c0e2788375ca30d77061ac1ebc96452b7
+FROM nousresearch/hermes-agent:v0.23.6@sha256:0baca7f8fc79c3cac0b06d3537e8d2e98b5ee1283f2d7d73a763d42cabfa579b
 
 # The only addition to the official image is the Railway start script (mode 0755 in git).
 # ENTRYPOINT stays untouched, so s6-overlay still bootstraps /opt/data as root
